@@ -69,9 +69,9 @@ Developed an "8-page interactive Power BI dashboard" including:
 
 # Step 8: Business Impact
 This system helps healthcare providers to:
-  Identify high-risk patients in advance
-  Reduce missed appointments by targeted reminders
-  Improve hospital resource utilization
-  Optimize appointment scheduling
-  Improve patient care quality and operational efficiency
+* Identify high-risk patients in advance
+* Reduce missed appointments by targeted reminders
+* Improve hospital resource utilization
+* Optimize appointment scheduling
+* Improve patient care quality and operational efficiency
 
